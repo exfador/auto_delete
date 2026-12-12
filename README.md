@@ -1,8 +1,12 @@
-# Lot Purge for FunPay Cardinal
+![Lot Purge](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-auto_delete.png)
 
-This plugin removes **all listings** from the connected FunPay seller account.
+# Bulk listing removal for FunPay Cardinal
 
-> [!WARNING]
-> The operation affects the entire catalog. Review the [plugin source](delete_plugin.py) and keep a separate copy of the listing details before considering it. Do not use a live store to test deletion.
+> [!CAUTION]
+> **This affects every listing in the connected store.** Do not test this plugin on a live catalog.
 
-The registered Telegram command is `/delete_lots`. If you only need to collect listing IDs, see [FunPay lot lookup](https://github.com/exfador/fpc_find_id_lots).
+## Check the scope first
+
+If you want a list of IDs or need to change a subcategory filter, use [FunPay lot lookup](https://github.com/exfador/fpc_find_id_lots). Those tasks do not require deleting listings.
+
+The command registered by Lot Purge is `/delete_lots`. Review the [plugin source](delete_plugin.py) and keep a separate copy of the listing details before considering any catalog changes.
