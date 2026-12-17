@@ -1,5 +1,3 @@
-![Lot Purge](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-auto_delete.png)
-
 # Bulk listing removal for FunPay Cardinal
 
 > [!CAUTION]
